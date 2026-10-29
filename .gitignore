@@ -4,3 +4,6 @@ AGENTS.md
 notes.md
 gsc.png
 gsc*.png
+.crush/
+.DS_Store
+*resume.sh
