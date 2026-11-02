@@ -577,6 +577,65 @@ a:hover {
 }
 
 /* ============================================
+   Education Section
+   ============================================ */
+
+.education-content {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.education-card {
+    background: var(--color-white);
+    padding: var(--spacing-3xl);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--color-gray-200);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-base);
+}
+
+.education-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-gray-300);
+}
+
+.education-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 72px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+    border-radius: var(--radius-xl);
+    color: var(--color-white);
+    margin-bottom: var(--spacing-xl);
+}
+
+.education-card h3 {
+    font-size: var(--font-size-2xl);
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.education-card p {
+    max-width: 620px;
+    margin: 0 auto var(--spacing-xl);
+    font-size: var(--font-size-lg);
+    color: var(--color-gray-600);
+    line-height: 1.7;
+}
+
+.education-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-md);
+}
+
+/* ============================================
    Publications Section
    ============================================ */
 
@@ -1222,6 +1281,7 @@ a:hover {
 .section:not(.hero) .about-text,
 .section:not(.hero) .feature-card,
 .section:not(.hero) .research-card,
+.section:not(.hero) .education-card,
 .section:not(.hero) .publications-card,
 .section:not(.hero) .partner-card,
 .section:not(.hero) .contact-card {
@@ -1234,6 +1294,7 @@ a:hover {
 .section:not(.hero) .about-text.visible,
 .section:not(.hero) .feature-card.visible,
 .section:not(.hero) .research-card.visible,
+.section:not(.hero) .education-card.visible,
 .section:not(.hero) .publications-card.visible,
 .section:not(.hero) .partner-card.visible,
 .section:not(.hero) .contact-card.visible {
