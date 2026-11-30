@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const nav = document.querySelector('.nav');
     const navLinks = document.querySelectorAll('.nav-link');
     const sections = document.querySelectorAll('.section');
+    const heroBg = document.querySelector('.hero-bg');
     
     // Modal elements
     const infographicLink = document.getElementById('infographic-link');
@@ -26,6 +27,17 @@ document.addEventListener('DOMContentLoaded', function() {
             header.classList.add('scrolled');
         } else {
             header.classList.remove('scrolled');
+        }
+
+        if (heroBg && window.innerWidth > 640) {
+            const parallaxOffset = Math.max(
+                -30,
+                Math.min(30, heroBg.getBoundingClientRect().top * -0.08)
+            );
+            heroBg.style.setProperty(
+                '--hero-parallax-offset',
+                `${parallaxOffset}px`
+            );
         }
         
         lastScroll = currentScroll;
@@ -153,6 +165,7 @@ document.addEventListener('DOMContentLoaded', function() {
         .section:not(.hero) .research-card,
         .section:not(.hero) .education-card,
         .section:not(.hero) .publications-card,
+        .section:not(.hero) .press-card,
         .section:not(.hero) .partner-card,
         .section:not(.hero) .contact-card
     `);
