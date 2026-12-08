@@ -635,9 +635,9 @@ a:hover {
 
 .publications-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: 1fr;
     gap: var(--spacing-xl);
-    max-width: 900px;
+    max-width: 760px;
     margin: 0 auto;
 }
 
@@ -816,6 +816,11 @@ a:hover {
 
 .publication-title:hover {
     color: var(--color-accent);
+}
+
+.publication-divider {
+    border-top: 1px solid var(--color-gray-200);
+    margin: var(--spacing-lg) 0 0;
 }
 
 .publication-source {
